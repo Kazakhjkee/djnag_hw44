@@ -1,0 +1,8 @@
+
+{% extends 'base.html' %}
+{% block title %}Тяжёлая страница (кэш Redis){% endblock %}
+{% block content %}
+  <h1>Тяжёлая страница</h1>
+  <p>Эта страница вычисляется ~2 секунды, но результат кэшируется Redis (5 мин).</p>
+  <pre class="p-3 bg-light border rounded">{{ value }}</pre>
+{% endblock %}

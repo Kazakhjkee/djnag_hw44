@@ -1,0 +1,11 @@
+
+{% extends 'base.html' %}
+{% block title %}Главная{% endblock %}
+{% block content %}
+  <h1>HW44 — Кэширование</h1>
+  <ul>
+    <li><strong>Redis (django-redis)</strong>: декоратор <code>@cache_page(5 минут)</code> кэширует «тяжёлую» страницу.</li>
+    <li><strong>Клиентское кэширование</strong>: <code>/api/time/</code> отдаёт <code>ETag</code>, <code>Last-Modified</code> и <code>Cache-Control</code> (1 мин), поддерживает 304.</li>
+    <li><strong>Service Worker</strong>: регистрируется и кэширует shell/страницы в офлайн-режиме (demo).</li>
+  </ul>
+{% endblock %}
